@@ -1,0 +1,1 @@
+{"limits":[{"kind":"session","percent":14,"resets_at":"2026-11-23T09:20:00+00:00"},{"kind":"weekly_all","percent":29,"resets_at":"2026-11-27T15:00:00+00:00"},{"kind":"weekly_scoped","percent":39,"resets_at":"2026-11-27T15:00:00+00:00","scope":{"model":{"display_name":"Sonnet"}}}]}

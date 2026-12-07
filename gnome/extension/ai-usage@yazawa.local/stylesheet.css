@@ -1,0 +1,283 @@
+/* Panel face (Ubuntu Yaru top bar is dark: #131313) */
+.ai-usage-label {
+    font-weight: bold;
+    padding: 0 3px;
+}
+
+.ai-usage-label.ai-usage-ok {
+    color: #6ee79c;
+}
+
+.ai-usage-label.ai-usage-warn {
+    color: #ffd84d;
+}
+
+.ai-usage-label.ai-usage-low {
+    color: #ff7b72;
+}
+
+.ai-usage-label.ai-usage-unknown {
+    color: #d1d5db;
+}
+
+.ai-usage-sep {
+    color: #9ca3af;
+    padding: 0 1px;
+}
+
+/* Dropdown container (default: high-contrast light theme for Yaru popup) */
+.ai-usage-menu-item {
+    padding: 4px 10px;
+}
+
+.ai-usage-popup {
+    spacing: 8px;
+    min-width: 300px;
+}
+
+/* Provider card */
+.ai-usage-card {
+    background-color: #f2f4f7;
+    border: 1px solid #cfd5df;
+    border-radius: 10px;
+    padding: 10px 12px;
+    spacing: 8px;
+}
+
+.ai-usage-card-header {
+    spacing: 8px;
+}
+
+.ai-usage-badge {
+    font-size: 11px;
+    font-weight: bold;
+    color: #ffffff;
+    border-radius: 5px;
+    padding: 1px 6px;
+}
+
+.ai-usage-badge.ai-usage-fill-ok {
+    background-color: #146c43;
+}
+
+.ai-usage-badge.ai-usage-fill-warn {
+    background-color: #b45309;
+}
+
+.ai-usage-badge.ai-usage-fill-low {
+    background-color: #c81e1e;
+}
+
+.ai-usage-badge.ai-usage-fill-unknown {
+    background-color: #4b5563;
+}
+
+.ai-usage-provider-title {
+    font-size: 13px;
+    font-weight: bold;
+    color: #111827;
+}
+
+.ai-usage-stale-badge {
+    font-size: 10px;
+    font-weight: bold;
+    color: #92400e;
+    background-color: #fef3c7;
+    border: 1px solid #f59e0b;
+    border-radius: 4px;
+    padding: 1px 6px;
+}
+
+.ai-usage-group-title {
+    font-size: 11px;
+    font-weight: bold;
+    color: #374151;
+    padding-top: 6px;
+    border-top: 1px solid #cfd5df;
+}
+
+/* Gauge row */
+.ai-usage-row {
+    spacing: 4px;
+}
+
+.ai-usage-row-meta {
+    spacing: 8px;
+}
+
+.ai-usage-win-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #1f2937;
+}
+
+.ai-usage-win-pct {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.ai-usage-popup .ai-usage-ok {
+    color: #146c43;
+}
+
+.ai-usage-popup .ai-usage-warn {
+    color: #9a4e00;
+}
+
+.ai-usage-popup .ai-usage-low {
+    color: #b91c1c;
+}
+
+.ai-usage-popup .ai-usage-unknown {
+    color: #4b5563;
+}
+
+.ai-usage-bar-track {
+    height: 8px;
+    border-radius: 4px;
+    background-color: #d1d5db;
+}
+
+.ai-usage-bar-fill {
+    height: 8px;
+    border-radius: 4px;
+}
+
+.ai-usage-bar-fill.ai-usage-fill-ok {
+    background-color: #16a34a;
+}
+
+.ai-usage-bar-fill.ai-usage-fill-warn {
+    background-color: #d97706;
+}
+
+.ai-usage-bar-fill.ai-usage-fill-low {
+    background-color: #dc2626;
+}
+
+.ai-usage-bar-fill.ai-usage-fill-unknown {
+    background-color: #6b7280;
+}
+
+.ai-usage-reset-credits {
+    padding-top: 6px;
+    border-top: 1px solid #cfd5df;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-reset-credits {
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ai-usage-reset-text {
+    font-size: 10px;
+    color: #4b5563;
+}
+
+.ai-usage-error-text {
+    font-size: 11px;
+    color: #b91c1c;
+    max-width: 276px;
+}
+
+.ai-usage-empty {
+    font-size: 12px;
+    color: #374151;
+    padding: 8px 4px;
+}
+
+.ai-usage-updated {
+    font-size: 10px;
+    color: #4b5563;
+    padding-top: 2px;
+}
+
+/* Dark theme overrides (when GNOME color-scheme is prefer-dark) */
+.ai-usage-popup.ai-usage-dark .ai-usage-card {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-badge {
+    color: #111827;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-badge.ai-usage-fill-ok {
+    background-color: #4ade80;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-badge.ai-usage-fill-warn {
+    background-color: #facc15;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-badge.ai-usage-fill-low {
+    background-color: #f87171;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-badge.ai-usage-fill-unknown {
+    background-color: #9ca3af;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-provider-title {
+    color: #f9fafb;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-stale-badge {
+    color: #fde047;
+    background-color: rgba(250, 204, 21, 0.22);
+    border: 1px solid rgba(250, 204, 21, 0.45);
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-group-title {
+    color: #d1d5db;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-win-label {
+    color: #f3f4f6;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-ok {
+    color: #6ee79c;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-warn {
+    color: #ffd84d;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-low {
+    color: #ff7b72;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-unknown {
+    color: #c7c7cc;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-bar-track {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-bar-fill.ai-usage-fill-ok {
+    background-color: #4ade80;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-bar-fill.ai-usage-fill-warn {
+    background-color: #facc15;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-bar-fill.ai-usage-fill-low {
+    background-color: #f87171;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-bar-fill.ai-usage-fill-unknown {
+    background-color: #9ca3af;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-reset-text,
+.ai-usage-popup.ai-usage-dark .ai-usage-empty,
+.ai-usage-popup.ai-usage-dark .ai-usage-updated {
+    color: #d1d5db;
+}
+
+.ai-usage-popup.ai-usage-dark .ai-usage-error-text {
+    color: #fca5a5;
+}
